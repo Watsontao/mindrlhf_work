@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \":*)",
+      "Bash(python -c \"import pyarrow.parquet as pq; meta = pq.read_metadata\\(''d:/Desktop/work/verl0.7.0/data/math/test.parquet''\\); print\\(meta.num_rows\\)\")",
+      "Bash(python:*)",
+      "Bash(dir \"d:\\\\Desktop\\\\work\\\\verl0.7.0\\\\check_dataset.py\")",
+      "Bash(python -c \"exec\\(open\\(''check_dataset.py''\\).read\\(\\)\\)\")",
+      "Bash(python -c \"print\\(1+1\\)\")",
+      "Read(//c/Users/2025/data/math/**)",
+      "Read(//c/Users/2025/data/math_hard/**)",
+      "WebSearch",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(gh api:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:papers.cool)",
+      "WebFetch(domain:www.emergentmind.com)",
+      "WebFetch(domain:www.semanticscholar.org)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/verl-project/verl-recipe/main/retool/run_qwen2_7b_dapo.sh\")",
+      "Bash(curl -L -s \"https://github.com/verl-project/verl-recipe/blob/main/retool/run_qwen2_7b_dapo.sh\")",
+      "Bash(python3 -c \"import sys; content = sys.stdin.read\\(\\); import re; code = re.findall\\(r''''<table[^>]*>.*?</table>'''', content, re.DOTALL\\); print\\(code[0][:5000] if code else content[:3000]\\)\")",
+      "Read(//d/Desktop/work/verl0.7.0/{sum+=$2; n++} END {printf \"\"\"\"\"\"\"\"baseline 平均每步: %.1fs, 总58步估计: %.1fh/n\"\"\"\"\"\"\"\", sum/n, sum/n*58/**)",
+      "Read(//d/Desktop/work/verl0.7.0/{sum+=$2; n++} END {printf \"\"\"\"\"\"\"\"segment rollout 平均每步: %.1fs, 总58步估计: %.1fh/n\"\"\"\"\"\"\"\", sum/n, sum/n*58/**)",
+      "Bash(grep -v \"^$\\\\|WARNING\\\\|INFO\\\\|UserWarning\\\\|RuntimeWarning\\\\|warnings\\\\|Loading check\")"
+    ]
+  }
+}
